@@ -30,3 +30,7 @@ Then start the client with
 `npm start`
 
 The client will start by default on localhsot:3000
+
+## Homepage
+
+![image](https://user-images.githubusercontent.com/62254235/209868267-bd0c7a78-764c-4f6b-b7ac-7eeafb31dfa2.png)
